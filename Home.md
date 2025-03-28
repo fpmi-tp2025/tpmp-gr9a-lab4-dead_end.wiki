@@ -24,6 +24,6 @@
 
 ## [Презентация проекта:](Presentation)
 
-## [Курс GitHub Pages](Курс_GitHub_Pages)
+## [Курс GitHub Pages](Kurs_GitHub_Pages)
 
 
