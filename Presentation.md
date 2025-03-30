@@ -1,1 +1,2 @@
 # Презентация проекта 
+Презентация нашего проекта находиться по ссылке: [ссылка](https://www.figma.com/proto/3HcJu6BhrR3WhDRp7zWzHm/music-shop-presentashion?page-id=0%3A1&node-id=10-112&viewport=708%2C630%2C0.27&t=0S0miOcYFAxjWXxb-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=24%3A254)
