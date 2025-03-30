@@ -11,8 +11,7 @@
 
 *Диаграмма вариантов использования* показывает, как пользователь взаимодействует с системой. Она помогает определить основные функции, которые система должна выполнять.
 
-![Диаграмма вариантов использования]
-(https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/use-cases.drawio.png)
+![Диаграмма вариантов использования](https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/use-cases.drawio.png)
 
 **Краткое описание:**
 - Диаграмма показывает все возможные варианты использования приложения, как пользователь взаимодействует.
@@ -23,8 +22,7 @@
 
 *Диаграмма классов* описывает структуру системы, показывая классы, их атрибуты и методы. Это важно для понимания архитектуры приложения.
 
-![Диаграмма классов]
-(https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/classes.drawio.png)
+![Диаграмма классов](https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/classes.drawio.png)
 
 **Краткое описание:**
 - Класс `Car` описывает все атрибуты автомобиля.
@@ -37,8 +35,7 @@
 
 *Диаграмма деятельности* иллюстрирует последовательность действий и принятия решений в системе. Она полезна для понимания рабочего процесса.
 
-![Диаграмма деятельности]
-(https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/activities.drawio.png)
+![Диаграмма деятельности](https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/activities.drawio.png)
 
 **Краткое описание:**
 - Начало процесса.
@@ -52,8 +49,7 @@
 
 *Диаграмма последовательности* показывает, как объекты взаимодействуют друг с другом в процессе выполнения функции. Она помогает понять порядок вызовов методов.
 
-![Диаграмма последовательности]
-(https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/sequence.drawio.png)
+![Диаграмма последовательности](https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/sequence.drawio.png)
 
 **Краткое описание:**
 - Пользователь инициирует запрос.
@@ -66,8 +62,7 @@
 
 *Диаграмма компонентов* отображает структуру системы на более высоком уровне, показывая, как компоненты взаимодействуют друг с другом.
 
-![Диаграмма компонентов]
-(https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/components.drawio.png)
+![Диаграмма компонентов](https://github.com/fpmi-tp2025/tpmp-gr9a-lab3-AleinikK666/blob/main/diagrams/components.drawio.png)
 
 **Краткое описание:**
 - Компоненты приложения, такие как пользовательский интерфейс, бизнес-логика и база данных.
