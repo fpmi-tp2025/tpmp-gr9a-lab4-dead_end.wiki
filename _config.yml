@@ -1,0 +1,13 @@
+title: "Документация проекта"
+description: "Документация к проекту Музыкальный салон"
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include: ['.wiki']
+
+# Разрешаем обработку файлов в папке wiki
+include:
+  - '.wiki'
