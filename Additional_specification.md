@@ -10,72 +10,88 @@
 ### Ожидание
 Программа должна вывести сообщение о том, что пользователь имеет доступ к запросам, помеченным *.
 ### Результат
-![test2](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test2.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test2.png)
+
 
 ## Ограничение доступа клиента
 ### Ожидание
 Программа должна вывести сообщение об ограниченном доступе.
 ### Результат
-![test4](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test4.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test4.png)
 
 ## Выбор типа запроса
 ### Ожидание
 Программа должна вывести список возможных запросов.
 ### Результат
-![test3](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test3.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test3.png)
 
 ## Запросы
 ## 1. Сведения о количестве проданных и оставшихся компактов одного вида по убыванию разницы
 ### Ожидание
 Программа дает информацию по запросу
 ### Результат
-![test5](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test5.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test5.png)
 
 ### 2. Сведения о количестве и стоимости компактов, проданных за указанный период
 ### Ожидание
 Программа дает информацию по указанному запросу.
 ### Результат
-![test6](
 ![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test6.png)
 
 ### 3. Информация о компакте, который был продан максимальное количество раз (*)
 ### Ожидание
 Программа выдает информацию по запросу.
 ### Результат
-![test7](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test7.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test7.png)
+
 
 ### 4. Информация о количестве проданных компакт-дисков самого популярного исполнителя (*)
 ### Ожидание
 Программа выдает информацию по запросу.
 ### Результат
-![test8](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test8.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test8.png)
 
 ### 5. Информация об авторах (количество и сумма проданных компактов авторов)
 ### Ожидание
 Программа выдает информацию по запросу.
 ### Результат
-![test9](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test9.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test9.png)
 
 ### 6. Информация о торговле за период
 ### Ожидание
 Программа выдает информацию по запросу.
 ### Результат
-![test10](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test10.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test10.png)
 
 ### 7. Информация о торговле компакт-дисками (*)
 ### Ожидание
 Программа выдает информацию по запросу.
 ### Результат
-![test11](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test11.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test11.png)
 
 ## Обновление 
 ### Ожидание
 Программа обновляет.
 ### Результат
-![test14](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test14.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test14.png)
+
 
 ### Ожидание
 Программа не обновляет.
 ### Результат
-![test13](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test13.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test13.png)
+
+
+## Удаление
+### Ожидание
+Программа удаляет данные.
+### Результат
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/test15.png)
+
+## Отчёт по покрытию кода тестами
+### Ожидание
+Отчёт по покрытию кода тестами располагается в папке coverage_html. Основной файл - index.html. 
+### Результат
+![](https://github.com/fpmi-tp2025/tpmp-gr9a-lab4-dead_end/blob/QA/QA/pokr.png)
+
 
